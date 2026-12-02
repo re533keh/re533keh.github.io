@@ -1,0 +1,1198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄果al短剧_黄果短剧平台热门剧目_短剧推荐与追剧指南</title>
+<meta name="description" content="黄果al短剧是聚焦竖屏微短剧的内容平台，提供黄果短剧热门剧目榜单、新剧定档信息、类型分类入口与追剧顺序指南，适合喜欢快节奏剧情与碎片化追剧的用户查阅。">
+<meta name="keywords" content="竖屏微短剧,短剧排行榜,短剧定档日历,甜宠短剧,逆袭短剧">
+<style>
+:root{
+  --brand:#e8542f;
+  --brand-deep:#c23c1c;
+  --brand-soft:#fde7df;
+  --ink:#1c1a19;
+  --ink-2:#4a4642;
+  --ink-3:#7a746e;
+  --line:#e6e1db;
+  --bg:#faf7f3;
+  --panel:#ffffff;
+  --panel-2:#f4efe8;
+  --gold:#c9971f;
+  --radius-s:6px;
+  --radius-m:10px;
+  --radius-l:16px;
+  --shadow-s:0 1px 2px rgba(28,26,25,.06);
+  --shadow-m:0 4px 14px rgba(28,26,25,.08);
+  --shadow-l:0 10px 30px rgba(28,26,25,.10);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  --sticky-offset:98px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800}
+p{margin:0 0 .9em}
+ul,ol{margin:0;padding:0;list-style:none}
+section[id],div[id]{scroll-margin-top:var(--sticky-offset)}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,#f0764e);
+  color:#fff;font-size:13px;
+}
+.announce-in{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:36px;
+  display:flex;align-items:center;gap:14px;overflow:hidden;
+}
+.announce .tag{
+  flex:none;background:rgba(255,255,255,.22);border-radius:999px;
+  padding:1px 10px;font-size:12px;font-weight:700;letter-spacing:.02em;
+}
+.announce-track{flex:1;overflow:hidden;white-space:nowrap}
+.announce-track ul{display:flex;gap:34px;animation:marq 34s linear infinite}
+.announce-track li{flex:none;opacity:.96}
+.announce-track li b{color:#fff;font-weight:700}
+.announce-track li span{opacity:.8;margin-left:6px}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.announce-track ul{animation:none}}
+.announce .more{flex:none;font-size:12px;opacity:.9;border-bottom:1px dashed rgba(255,255,255,.6)}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:0;z-index:60;background:rgba(250,247,243,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:62px;
+  display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(145deg,var(--brand),#f8a03a);
+  display:grid;place-items:center;box-shadow:var(--shadow-s);
+}
+.logo-mark svg{width:22px;height:22px}
+.logo-text{font-size:19px;font-weight:900;letter-spacing:.01em;white-space:nowrap}
+.logo-text em{font-style:normal;color:var(--brand)}
+.head-nav{display:flex;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.head-nav::-webkit-scrollbar{display:none}
+.head-nav a{
+  flex:none;padding:7px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);font-weight:600;
+}
+.head-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:180px;height:36px;border:1px solid var(--line);border-radius:999px;
+  padding:0 36px 0 14px;font-size:13px;background:var(--panel);color:var(--ink);
+  transition:width .2s,border-color .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);width:210px}
+.search-wrap .sicon{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border:none;background:transparent;color:var(--ink-3);
+  cursor:pointer;display:grid;place-items:center;border-radius:50%;
+}
+.search-wrap .sicon:hover{color:var(--brand)}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;
+  border:none;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;
+  cursor:pointer;box-shadow:var(--shadow-s);transition:background .18s,transform .18s;
+}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--panel);border-radius:8px;
+  width:38px;height:36px;cursor:pointer;color:var(--ink-2);font-size:15px;line-height:1}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 420px at 82% -10%,#ffe6d8 0%,rgba(255,230,216,0) 62%),
+  radial-gradient(760px 380px at 6% 110%,#fdf1d6 0%,rgba(253,241,214,0) 60%),
+  var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:1360px;margin:0 auto;padding:46px 20px 42px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:4px 13px;font-size:12.5px;
+  color:var(--brand-deep);font-weight:700;box-shadow:var(--shadow-s);
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+.hero h1{
+  font-size:clamp(30px,4vw,46px);letter-spacing:.01em;margin:16px 0 12px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+  background:linear-gradient(90deg,#fbc7b3,#fde7df);z-index:-1;border-radius:3px;
+}
+.hero-lead{font-size:15.5px;color:var(--ink-2);max-width:560px;margin-bottom:20px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);
+  color:var(--ink);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;cursor:pointer;
+  transition:border-color .18s,color .18s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:22px;font-weight:900;color:var(--ink);letter-spacing:.01em}
+.hero-stats b small{font-size:12px;font-weight:700;color:var(--ink-3);margin-left:2px}
+.hero-stats span{font-size:12.5px;color:var(--ink-3)}
+.hero-visual{position:relative}
+.phone-frame{
+  width:100%;max-width:330px;margin-left:auto;background:#141110;border-radius:28px;padding:10px;
+  box-shadow:var(--shadow-l);transform:rotate(-2.4deg);
+}
+.phone-screen{
+  position:relative;border-radius:20px;overflow:hidden;background:#221e1c;aspect-ratio:9/15.5;
+  display:flex;flex-direction:column;
+}
+.phone-screen img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.9}
+.phone-overlay{
+  position:relative;z-index:2;margin-top:auto;padding:16px 14px;
+  background:linear-gradient(180deg,rgba(20,17,16,0),rgba(20,17,16,.92) 46%);
+  color:#fff;
+}
+.phone-overlay .ep{
+  display:inline-block;font-size:11px;background:var(--brand);border-radius:4px;padding:1px 7px;font-weight:700;
+}
+.phone-overlay h3{font-size:15px;margin:8px 0 4px;color:#fff}
+.phone-overlay p{font-size:11.5px;color:rgba(255,255,255,.72);margin:0;line-height:1.6}
+.phone-bar{
+  position:absolute;top:0;left:0;right:0;z-index:3;display:flex;gap:4px;padding:8px 10px;
+}
+.phone-bar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.32)}
+.phone-bar i.on{background:var(--brand)}
+.hero-float{
+  position:absolute;left:-14px;bottom:34px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);padding:10px 14px;box-shadow:var(--shadow-m);font-size:12.5px;
+  display:flex;align-items:center;gap:9px;max-width:220px;
+}
+.hero-float .dot{width:8px;height:8px;border-radius:50%;background:#25a06a;flex:none;box-shadow:0 0 0 3px #d8f0e5}
+.hero-float b{font-weight:800}
+.hero-float span{color:var(--ink-3);font-size:11.5px;display:block}
+
+/* ---------- 布局骨架 ---------- */
+.shell{max-width:1360px;margin:0 auto;padding:30px 20px 0;display:grid;
+  grid-template-columns:184px minmax(0,1fr) 256px;gap:28px;align-items:start}
+.rail{position:sticky;top:var(--sticky-offset)}
+.rail-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:14px;box-shadow:var(--shadow-s)}
+.rail-title{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--ink-3);
+  text-transform:uppercase;margin-bottom:10px}
+.chan-list li+li{margin-top:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 9px;border-radius:7px;font-size:13.5px;font-weight:600;color:var(--ink-2);
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chan-list a i{font-style:normal;font-size:11px;color:var(--ink-3);font-weight:600}
+.rail-split{height:1px;background:var(--line);margin:12px 0}
+.rail-note{font-size:12px;color:var(--ink-3);line-height:1.7}
+.rail-note b{color:var(--brand-deep)}
+
+.rank-card{margin-top:18px}
+.rank-list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.rank-list li:last-child{border-bottom:none}
+.rank-list .no{
+  flex:none;width:20px;height:20px;border-radius:5px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:800;background:var(--panel-2);color:var(--ink-3);margin-top:2px;
+}
+.rank-list li:nth-child(1) .no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .no{background:#f4926c;color:#fff}
+.rank-list li:nth-child(3) .no{background:#f8c48f;color:#7a4a12}
+.rank-list .t{font-weight:700;color:var(--ink);display:block;line-height:1.5}
+.rank-list .m{color:var(--ink-3);font-size:11.5px}
+
+/* ---------- 主栏通用 ---------- */
+.main-col{min-width:0}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-l);
+  padding:24px;box-shadow:var(--shadow-s);margin-bottom:24px;
+}
+.panel-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.panel-head h2{font-size:20px;letter-spacing:.01em}
+.panel-head h2 small{display:block;font-size:12.5px;font-weight:600;color:var(--ink-3);margin-top:3px;letter-spacing:0}
+.panel-head .link{font-size:13px;color:var(--brand-deep);font-weight:700;white-space:nowrap}
+.panel-head .link:hover{text-decoration:underline}
+.lede{color:var(--ink-2);font-size:14.5px}
+.lede strong{color:var(--ink);font-weight:800}
+
+/* 概览 */
+.overview-body{columns:2;column-gap:30px;font-size:14.5px;color:var(--ink-2)}
+.overview-body p{margin:0 0 .85em;break-inside:avoid}
+.overview-body p:first-child::first-letter{
+  font-size:34px;font-weight:900;color:var(--brand);float:left;line-height:1;margin:4px 6px 0 0;
+}
+@media (max-width:900px){.overview-body{columns:1}}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;background:var(--panel);
+  display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s,border-color .2s;
+}
+.card:hover{box-shadow:var(--shadow-m);transform:translateY(-2px);border-color:#f0c7b8}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .badge{
+  position:absolute;left:8px;top:8px;background:rgba(20,17,16,.78);color:#fff;
+  font-size:11px;font-weight:700;border-radius:5px;padding:2px 7px;backdrop-filter:blur(4px);
+}
+.card .score{
+  position:absolute;right:8px;top:8px;background:#fff;color:var(--brand-deep);
+  font-size:11.5px;font-weight:800;border-radius:5px;padding:2px 6px;box-shadow:var(--shadow-s);
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:14.5px;margin-bottom:6px}
+.card-body .desc{font-size:12.5px;color:var(--ink-2);line-height:1.65;margin:0 0 10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:11px;color:var(--ink-3);background:var(--panel-2);border-radius:4px;padding:1px 6px}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--ink-3);margin-top:10px;padding-top:9px;border-top:1px dashed var(--line)}
+.card-meta b{color:var(--brand-deep);font-weight:800}
+
+/* 动态列表 */
+.feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.feed li{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.feed .time{flex:none;width:60px;font-size:11.5px;color:var(--ink-3);font-weight:700;padding-top:2px}
+.feed .txt{min-width:0}
+.feed .txt b{display:block;font-size:13.5px;font-weight:800;line-height:1.5}
+.feed .txt p{font-size:12.5px;color:var(--ink-2);margin:2px 0 0;line-height:1.6}
+.feed .txt .tagline{color:var(--brand-deep);font-weight:700}
+
+/* 分类 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cat{
+  display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:12px 13px;background:var(--panel);text-align:left;cursor:pointer;transition:.18s;
+}
+.cat:hover{border-color:var(--brand);background:#fff8f5}
+.cat b{font-size:13.5px;font-weight:800;color:var(--ink)}
+.cat span{font-size:11.5px;color:var(--ink-3)}
+.cat em{font-style:normal;font-size:11px;color:var(--brand-deep);font-weight:700;margin-top:4px}
+
+/* 深度解析 */
+.deep h2{font-size:22px;margin-bottom:6px}
+.deep .sub{font-size:13px;color:var(--ink-3);margin-bottom:18px}
+.deep h3{font-size:16.5px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--brand);line-height:1.3}
+.deep p{font-size:14.5px;color:var(--ink-2)}
+.deep ul.plain{margin:0 0 14px}
+.deep ul.plain li{position:relative;padding-left:16px;font-size:14.5px;color:var(--ink-2);margin-bottom:6px}
+.deep ul.plain li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--brand)}
+.deep .callout{
+  background:var(--panel-2);border-left:3px solid var(--gold);border-radius:0 var(--radius-s) var(--radius-s) 0;
+  padding:12px 16px;font-size:13.5px;color:var(--ink-2);margin:16px 0;
+}
+.deep .callout b{color:var(--ink)}
+
+/* 追剧路径 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;align-items:start;
+  border:1px solid var(--line);border-radius:var(--radius-m);padding:14px 16px;background:var(--panel);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:900;font-size:14px;
+}
+.step h4{font-size:14.5px;margin-bottom:3px}
+.step p{font-size:13px;color:var(--ink-2);margin:0}
+.step .hint{font-size:11.5px;color:var(--ink-3);margin-top:5px;display:block}
+
+/* 对照 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.compare > div{border:1px solid var(--line);border-radius:var(--radius-m);padding:14px 16px;background:var(--panel)}
+.compare > div:first-child{background:#fff8f5;border-color:#f3d3c6}
+.compare h4{font-size:14px;margin-bottom:8px;color:var(--brand-deep)}
+.compare > div:last-child h4{color:#2a6b8f}
+.compare ul li{font-size:13px;color:var(--ink-2);padding:4px 0 4px 15px;position:relative}
+.compare ul li::before{content:"›";position:absolute;left:0;color:var(--ink-3);font-weight:800}
+
+/* FAQ */
+.faq details{border:1px solid var(--line);border-radius:var(--radius-m);background:var(--panel);margin-bottom:9px;overflow:hidden}
+.faq details[open]{border-color:#f0c7b8;background:#fffaf8}
+.faq summary{
+  cursor:pointer;list-style:none;padding:13px 42px 13px 16px;font-size:14px;font-weight:700;
+  position:relative;line-height:1.55;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:18px;color:var(--brand);font-weight:700;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 16px 14px;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.faq .ans p{margin:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{border:1px solid var(--line);border-radius:var(--radius-m);padding:12px 14px;background:var(--panel)}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:#fff;background:linear-gradient(140deg,#f0764e,#c23c1c);
+}
+.cmt:nth-child(3n) .avatar{background:linear-gradient(140deg,#6ba8c9,#2a6b8f)}
+.cmt:nth-child(4n) .avatar{background:linear-gradient(140deg,#d7b25c,#a87a12)}
+.cmt:nth-child(5n) .avatar{background:linear-gradient(140deg,#8fbf8a,#3f7a45)}
+.cmt-head b{font-size:12.5px;font-weight:800}
+.cmt-head span{font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:12.8px;color:var(--ink-2);margin:0;line-height:1.7}
+.cmt .star{color:var(--gold);font-size:11px;letter-spacing:1px}
+
+/* 资讯 */
+.news li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.news li:last-child{border-bottom:none}
+.news img{width:104px;height:70px;object-fit:cover;border-radius:var(--radius-s)}
+.news h4{font-size:14px;margin-bottom:3px}
+.news h4 a:hover{color:var(--brand-deep)}
+.news p{font-size:12.5px;color:var(--ink-2);margin:0;line-height:1.65}
+.news .date{font-size:11.5px;color:var(--ink-3);font-weight:700}
+
+/* 推荐标签 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;
+  color:var(--ink-2);font-weight:600;background:var(--panel);transition:.18s;
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--brand-deep);background:#fff8f5}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:20px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 16px}
+.tl-item::before{
+  content:"";position:absolute;left:-19px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand);
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-item .d{font-size:11.5px;color:var(--brand-deep);font-weight:800;letter-spacing:.02em}
+.tl-item b{display:block;font-size:13.5px;margin:1px 0 2px}
+.tl-item p{font-size:12.5px;color:var(--ink-2);margin:0;line-height:1.65}
+
+/* 无结果 */
+.no-result{display:none;padding:22px;text-align:center;color:var(--ink-3);font-size:13.5px;
+  border:1px dashed var(--line);border-radius:var(--radius-m)}
+.no-result b{color:var(--ink)}
+
+/* ---------- 页尾 ---------- */
+.site-foot{background:#1a1715;color:#b9b2ab;margin-top:40px;padding:38px 0 26px;font-size:13px}
+.foot-in{max-width:1360px;margin:0 auto;padding:0 20px}
+.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;padding-bottom:26px;border-bottom:1px solid #322c28}
+.foot-brand .logo-text{color:#fff;font-size:18px}
+.foot-brand .logo-text em{color:#f0764e}
+.foot-brand p{margin-top:10px;color:#8f8880;font-size:12.5px;line-height:1.8;max-width:300px}
+.foot-col h4{font-size:13px;color:#fff;margin-bottom:10px;font-weight:800;letter-spacing:.03em}
+.foot-col li{margin-bottom:6px}
+.foot-col a{color:#9a928a;font-size:12.5px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  color:#7a736c;font-size:12px;line-height:1.8}
+.foot-bottom .note{max-width:640px}
+.foot-bottom b{color:#b9b2ab;font-weight:700}
+
+/* 搜索命中高亮 */
+.hit{outline:2px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .shell{grid-template-columns:172px minmax(0,1fr) 232px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  :root{--sticky-offset:98px}
+  .shell{grid-template-columns:minmax(0,1fr) 250px;gap:22px}
+  .rail-left{display:none}
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-visual{max-width:340px;margin:0 auto}
+  .phone-frame{margin:0 auto;transform:rotate(-1.6deg)}
+  .hero-float{left:0}
+  .head-nav{display:none}
+  .head-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;background:var(--panel);
+    flex-direction:column;padding:10px 16px 16px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-m);gap:2px;max-height:70vh;overflow:auto;
+  }
+  .site-head{position:sticky}
+  .head-in{position:relative;flex-wrap:wrap}
+  .menu-btn{display:block}
+  .search-wrap input{width:150px}
+}
+@media (max-width:900px){
+  .feed{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media (max-width:740px){
+  .shell{grid-template-columns:1fr;padding:20px 14px 0}
+  .rail{position:static}
+  .rail-right{margin-top:4px}
+  .hero-in{padding:30px 14px 30px}
+  .hero-stats{gap:18px}
+  .panel{padding:18px 16px;border-radius:var(--radius-m)}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+  .announce-in{height:34px;padding:0 14px;gap:10px}
+  .announce .more{display:none}
+  .search-wrap input{width:120px}
+  .search-wrap input:focus{width:150px}
+  .head-in{height:auto;padding:9px 14px;gap:10px}
+  .logo-text{font-size:17px}
+  .foot-top{grid-template-columns:1fr}
+  .news li{grid-template-columns:80px minmax(0,1fr)}
+  .news img{width:80px;height:58px}
+  .deep h3{margin-top:18px}
+  .overview-body p:first-child::first-letter{font-size:28px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="region" aria-label="平台更新公告">
+  <div class="announce-in">
+    <span class="tag">今日更新</span>
+    <div class="announce-track">
+      <ul>
+        <li><b>《退婚后我成了首富千金》</b><span>第 26 集已上线</span></li>
+        <li><b>《闪婚老公是隐藏大佬》</b><span>今晚 20:00 大结局</span></li>
+        <li><b>悬疑赛道新增 9 部</b><span>11 月 25 日</span></li>
+        <li><b>《重生之我在县城开超市》</b><span>评分升至 9.2</span></li>
+        <li><b>《退婚后我成了首富千金》</b><span>第 26 集已上线</span></li>
+        <li><b>《闪婚老公是隐藏大佬》</b><span>今晚 20:00 大结局</span></li>
+        <li><b>悬疑赛道新增 9 部</b><span>11 月 25 日</span></li>
+        <li><b>《重生之我在县城开超市》</b><span>评分升至 9.2</span></li>
+      </ul>
+    </div>
+    <a class="more" href="/#latest">全部动态</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/#top" aria-label="黄果al短剧首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2.5" y="5" width="12" height="14" rx="2.6" stroke="#fff" stroke-width="1.8"/>
+          <path d="M15.5 10.2 21 7.3v9.4l-5.5-2.9z" fill="#fff" opacity=".92"/>
+          <circle cx="7" cy="9.2" r="1.25" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="logo-text">黄果<em>al</em>短剧</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="headNav" aria-label="展开频道导航">☰</button>
+    <nav class="head-nav" id="headNav" aria-label="频道导航">
+      <a href="/#overview">平台概览</a>
+      <a href="/#featured">精选剧目</a>
+      <a href="/#latest">最新更新</a>
+      <a href="/#category">类型分类</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">追剧指南</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">相关资讯</a>
+      <a href="/#rank">热度榜单</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-wrap">
+        <input type="search" id="siteSearch" placeholder="搜剧目 / 类型" aria-label="搜索站点内剧目与类型">
+        <button class="sicon" id="searchBtn" aria-label="执行搜索">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>
+          </svg>
+        </button>
+      </div>
+      <button class="btn-primary" type="button" id="randomBtn">随机看一部</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="hero-eyebrow"><i></i>竖屏微短剧内容平台 · 2026 冬季档</span>
+      <h1>黄果al短剧</h1>
+      <p class="hero-lead">聚合甜宠、逆袭、悬疑、古装等九大赛道的竖屏短剧库，每日同步新剧定档与分集上线进度，并提供评分、看点拆解与追剧顺序建议，帮你在碎片时间里挑到真正对味的那一部。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/#featured">浏览精选剧目</a>
+        <a class="btn-ghost" href="/#latest">看今日更新 →</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,286<small>部</small></b><span>在库短剧</span></div>
+        <div><b>37<small>部</small></b><span>今日更新</span></div>
+        <div><b>9<small>个</small></b><span>内容赛道</span></div>
+        <div><b>4.6<small>分</small></b><span>平均口碑</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="phone-bar" aria-hidden="true">
+            <i class="on"></i><i></i><i></i><i></i><i></i>
+          </div>
+          <img src="https://picsum.photos/seed/huangguo-duanju01/400/600" width="400" height="600" alt="《退婚后我成了首富千金》竖屏短剧封面" loading="eager">
+          <div class="phone-overlay">
+            <span class="ep">更新至 26 集</span>
+            <h3>退婚后我成了首富千金</h3>
+            <p>都市逆袭 · 单集 2 分钟 · 评分 9.1<br>今日 09:30 上线第 26 集</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-float">
+        <span class="dot" aria-hidden="true"></span>
+        <div><b>《闪婚老公是隐藏大佬》</b><span>今晚 20:00 大结局直播</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏 -->
+<div class="shell">
+
+  <!-- 左频道栏 -->
+  <aside class="rail rail-left" aria-label="频道索引">
+    <div class="rail-card">
+      <div class="rail-title">内容频道</div>
+      <ul class="chan-list">
+        <li><a href="/#category">都市逆袭<i>312</i></a></li>
+        <li><a href="/#category">甜宠闪婚<i>248</i></a></li>
+        <li><a href="/#category">古装宫斗<i>176</i></a></li>
+        <li><a href="/#category">悬疑推理<i>143</i></a></li>
+        <li><a href="/#category">重生复仇<i>138</i></a></li>
+        <li><a href="/#category">战神归来<i>112</i></a></li>
+        <li><a href="/#category">职场逆风<i>87</i></a></li>
+        <li><a href="/#category">家庭伦理<i>70</i></a></li>
+      </ul>
+      <div class="rail-split"></div>
+      <div class="rail-note">冬季档共 <b>37 部</b> 新剧在更，悬疑赛道本周新增 9 部，甜宠类更新节奏最快，平均每 2 天放出一集。</div>
+    </div>
+    <div class="rail-card rank-card" id="rank">
+      <div class="rail-title">今日热度榜</div>
+      <ol class="rank-list">
+        <li><span class="no">1</span><span><span class="t">退婚后我成了首富千金</span><span class="m">9.1 分 · 热度 9820</span></span></li>
+        <li><span class="no">2</span><span><span class="t">闪婚老公是隐藏大佬</span><span class="m">8.9 分 · 热度 9145</span></span></li>
+        <li><span class="no">3</span><span><span class="t">重生之我在县城开超市</span><span class="m">9.2 分 · 热度 8730</span></span></li>
+        <li><span class="no">4</span><span><span class="t">宫墙柳色</span><span class="m">8.7 分 · 热度 7920</span></span></li>
+        <li><span class="no">5</span><span><span class="t">第七号档案室</span><span class="m">8.8 分 · 热度 7460</span></span></li>
+        <li><span class="no">6</span><span><span class="t">战神归来之龙城</span><span class="m">8.4 分 · 热度 6980</span></span></li>
+        <li><span class="no">7</span><span><span class="t">我在律所当实习生</span><span class="m">8.6 分 · 热度 6410</span></span></li>
+      </ol>
+    </div>
+  </aside>
+
+  <!-- 中主栏 -->
+  <main class="main-col">
+
+    <!-- 1 主题领域概览 -->
+    <section class="panel" id="overview">
+      <div class="panel-head">
+        <h2>竖屏短剧这个领域，现在在演什么<small>从赛道结构到消费节奏的一次梳理</small></h2>
+      </div>
+      <div class="overview-body">
+        <p>竖屏短剧是以手机竖屏为原生画幅、单集时长多在 60 秒到 3 分钟之间、整部剧通常 20 到 100 集的连续剧形态。它与传统长剧最大的差别不在时长，而在叙事密度：开篇 15 秒必须抛出冲突，每集结尾必须留一个钩子，观众在地铁两站路的时间里就能完成一次情绪闭环。黄果al短剧收录的正是这一类内容，按赛道划分为都市逆袭、甜宠闪婚、古装宫斗、悬疑推理、重生复仇、战神归来、职场逆风、家庭伦理与轻喜剧九大方向。</p>
+        <p>当前赛道的结构相当清晰。都市逆袭与甜宠闪婚两部类合计占在库剧目的四成以上，产量最大、更新最勤，也是新人最容易上手的两类；古装宫斗制作成本更高，单部集数偏少但服化道精致，适合喜欢沉浸感的观众；悬疑推理是近半年增长最快的方向，从 9 月的 62 部增至 11 月的 143 部，代表作《第七号档案室》把单元案件与主线悬念做了结合，评分稳定在 8.8 分。</p>
+        <p>值得关注的具体变化有三点。其一，重生复仇类开始与职场题材融合，《我在律所当实习生》用一次败诉作为重生起点，把复仇对象从家族换成了行业潜规则，观众反馈比纯宅斗版本更耐看。其二，甜宠闪婚不再满足于「先婚后爱」的单一模板，《闪婚老公是隐藏大佬》把身份反转拆成三次递进揭示，节奏控制明显更成熟。其三，家庭伦理类出现了以县城生活为背景的轻量作品，《重生之我在县城开超市》用日常经营替代狗血冲突，9.2 分的口碑说明观众对「低刺激、高生活感」的内容有真实需求。</p>
+        <p>消费节奏上，一部 30 集左右的短剧通常 10 到 15 天更完，日更 2 到 3 集是主流排播；大结局前平台往往会加更一到两集并开放弹幕互动。对观众而言，判断一部剧值不值得追，最有效的三个信号是：前 3 集是否完成主角动机交代、第 8 至 12 集有没有明显注水、评论区是否集中在剧情讨论而非单纯刷颜值。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="panel" id="featured">
+      <div class="panel-head">
+        <h2>本周精选剧目<small>按口碑与完成度挑选的 9 部，覆盖主要赛道</small></h2>
+        <a class="link" href="/#rank">查看完整榜单</a>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-tuihun02/400/300" width="400" height="300" alt="《退婚后我成了首富千金》都市逆袭短剧封面" loading="lazy">
+            <span class="badge">都市逆袭</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>退婚后我成了首富千金</h3>
+            <p class="desc">订婚宴当场被退婚，女主转身继承生父留下的商业帝国。看点在于她没有立刻打脸，而是先用三个月补齐财务与法务知识，把复仇写成了一场有准备的商业谈判。</p>
+            <div class="tags"><span>打脸爽感</span><span>商战</span><span>女性成长</span></div>
+            <div class="card-meta"><span>更新至 26 集</span><b>热度 9820</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-shanhun03/400/300" width="400" height="300" alt="《闪婚老公是隐藏大佬》甜宠闪婚短剧封面" loading="lazy">
+            <span class="badge">甜宠闪婚</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>闪婚老公是隐藏大佬</h3>
+            <p class="desc">民政局门口临时搭伙的两个人，男方身份分三层揭开：普通程序员、投资方代表、家族掌权人。三次反转都踩在女主独立解决问题的节点上，不靠男主救场推进。</p>
+            <div class="tags"><span>先婚后爱</span><span>身份反转</span><span>轻喜剧</span></div>
+            <div class="card-meta"><span>今晚 20:00 大结局</span><b>热度 9145</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-chaoshi04/400/300" width="400" height="300" alt="《重生之我在县城开超市》生活流短剧封面" loading="lazy">
+            <span class="badge">重生复仇</span><span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>重生之我在县城开超市</h3>
+            <p class="desc">重生回 2018 年的县城青年，用一间三十平米的超市重写人生。冲突来自进货渠道、邻里关系和房租谈判，几乎没有强对抗，靠细节真实感取胜。</p>
+            <div class="tags"><span>生活流</span><span>年代感</span><span>经营</span></div>
+            <div class="card-meta"><span>更新至第 18 集</span><b>热度 8730</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-gongqiang05/400/300" width="400" height="300" alt="《宫墙柳色》古装宫斗短剧封面" loading="lazy">
+            <span class="badge">古装宫斗</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>宫墙柳色</h3>
+            <p class="desc">以尚宫局一名掌籍女官为主角，视角放在宫廷文书与账册上，宫斗手段更接近制度博弈。服化道按唐制复原，单集节奏偏慢但信息密度高。</p>
+            <div class="tags"><span>女官视角</span><span>制度博弈</span><span>唐制复原</span></div>
+            <div class="card-meta"><span>更新至第 14 集</span><b>热度 7920</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-dangan06/400/300" width="400" height="300" alt="《第七号档案室》悬疑推理短剧封面" loading="lazy">
+            <span class="badge">悬疑推理</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号档案室</h3>
+            <p class="desc">每 3 集一个独立案件，主线是档案室里一份被封存的旧卷宗。推理链条完整，线索都提前埋在画面里，适合习惯暂停找细节的观众。</p>
+            <div class="tags"><span>单元案件</span><span>本格推理</span><span>主线悬念</span></div>
+            <div class="card-meta"><span>更新至第 21 集</span><b>热度 7460</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-zhanshen07/400/300" width="400" height="300" alt="《战神归来之龙城》战神题材短剧封面" loading="lazy">
+            <span class="badge">战神归来</span><span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>战神归来之龙城</h3>
+            <p class="desc">退役特勤回到龙城守护家人，动作戏占比接近四成，打斗设计偏写实。剧情短板在情感线，但作为爽感消费足够直接。</p>
+            <div class="tags"><span>动作</span><span>守护家人</span><span>都市爽剧</span></div>
+            <div class="card-meta"><span>已完结 32 集</span><b>热度 6980</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-lvsuo08/400/300" width="400" height="300" alt="《我在律所当实习生》职场逆风短剧封面" loading="lazy">
+            <span class="badge">职场逆风</span><span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>我在律所当实习生</h3>
+            <p class="desc">把重生设定放在法学院毕业生身上，第一次败诉成为重来的起点。案件取材自劳动仲裁与消费纠纷，专业术语处理得克制，非法律背景也能跟上。</p>
+            <div class="tags"><span>律政</span><span>重生</span><span>职场成长</span></div>
+            <div class="card-meta"><span>更新至第 22 集</span><b>热度 6410</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-jiafeng09/400/300" width="400" height="300" alt="《母亲的第二次婚礼》家庭伦理短剧封面" loading="lazy">
+            <span class="badge">家庭伦理</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>母亲的第二次婚礼</h3>
+            <p class="desc">五十岁女性再婚引发的家庭分歧，三个子女各有立场，没有绝对反派。台词生活化，母女对话那场戏被评论区反复提及。</p>
+            <div class="tags"><span>中年女性</span><span>代际冲突</span><span>生活流</span></div>
+            <div class="card-meta"><span>已完结 24 集</span><b>热度 5820</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/huangguo-qingxi10/400/300" width="400" height="300" alt="《我家楼下的糖水铺》轻喜剧短剧封面" loading="lazy">
+            <span class="badge">轻喜剧</span><span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>我家楼下的糖水铺</h3>
+            <p class="desc">广州老城区一间糖水铺里的群像故事，每集一位熟客，靠对话和食物推进。适合睡前看，情绪平缓，没有强钩子也不影响观感。</p>
+            <div class="tags"><span>群像</span><span>市井</span><span>治愈</span></div>
+            <div class="card-meta"><span>更新至第 11 集</span><b>热度 5240</b></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的剧目，试试「悬疑」「闪婚」「重生」等关键词。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="panel" id="latest">
+      <div class="panel-head">
+        <h2>最新更新与播出动态<small>2026 年 11 月 24 日至 25 日</small></h2>
+      </div>
+      <ul class="feed">
+        <li><span class="time">今天 09:30</span><div class="txt"><b>退婚后我成了首富千金</b><p>第 26 集上线，女主首次进入董事会，与二叔的股权之争进入正面交锋。</p></div></li>
+        <li><span class="time">今天 09:00</span><div class="txt"><b>第七号档案室</b><p>第 21 集上线，新案件「雨夜车票」开启，旧卷宗编号首次与主线对应。</p></div></li>
+        <li><span class="time">今天 08:20</span><div class="txt"><b>重生之我在县城开超市</b><p>第 18 集上线，超市遭遇同行举报，评分由 9.1 升至 9.2。</p></div></li>
+        <li><span class="time">昨天 21:10</span><div class="txt"><b>宫墙柳色</b><p>第 14 集上线，尚宫局账册失窃案收束，女官与内侍监的同盟正式成立。</p></div></li>
+        <li><span class="time">昨天 20:00</span><div class="txt"><b>闪婚老公是隐藏大佬</b><p>第 29 集上线，第二层身份揭示，直播间同时在线人数创下平台新高。</p></div></li>
+        <li><span class="time">昨天 19:30</span><div class="txt"><b>我在律所当实习生</b><p>第 22 集上线，劳动仲裁案开庭，台词中引用了三条真实法条。</p></div></li>
+        <li><span class="time">11 月 23 日</span><div class="txt"><b>母亲的第二次婚礼</b><p>全 24 集完结，结局保留开放式处理，评论区出现两派解读。</p></div></li>
+        <li><span class="time">11 月 23 日</span><div class="txt"><b>我家楼下的糖水铺</b><p>第 11 集上线，本集为糖水铺老板个人前史，无主线推进。</p></div></li>
+        <li><span class="time">11 月 22 日</span><div class="txt"><b>战神归来之龙城</b><p>番外篇「旧部」上线两集，补完男主退役前的任务线。</p></div></li>
+        <li><span class="time">11 月 21 日</span><div class="txt"><b>平台排播调整</b><p>悬疑推理赛道自本周起改为每周二、五双更，单次更新 2 集。</p></div></li>
+        <li><span class="time">11 月 20 日</span><div class="txt"><b>冬季档新剧定档</b><p>《春深不知处》《一纸婚书》等 6 部新剧定档 12 月 2 日，题材集中在古装与甜宠。</p></div></li>
+        <li><span class="time">11 月 19 日</span><div class="txt"><b>弹幕互动开放</b><p>《退婚后我成了首富千金》第 20 集起开放角色弹幕，观众可对特定台词回应。</p></div></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="panel" id="category">
+      <div class="panel-head">
+        <h2>按类型找剧<small>八大赛道，点击进入对应分类</small></h2>
+      </div>
+      <div class="cat-grid">
+        <button class="cat" type="button" data-cat="都市逆袭"><b>都市逆袭</b><span>打脸、商战、身份反转</span><em>312 部</em></button>
+        <button class="cat" type="button" data-cat="甜宠闪婚"><b>甜宠闪婚</b><span>先婚后爱、契约关系</span><em>248 部</em></button>
+        <button class="cat" type="button" data-cat="古装宫斗"><b>古装宫斗</b><span>宅斗、朝堂、女官</span><em>176 部</em></button>
+        <button class="cat" type="button" data-cat="悬疑推理"><b>悬疑推理</b><span>单元案件、本格推理</span><em>143 部</em></button>
+        <button class="cat" type="button" data-cat="重生复仇"><b>重生复仇</b><span>时间回溯、翻盘改写</span><em>138 部</em></button>
+        <button class="cat" type="button" data-cat="战神归来"><b>战神归来</b><span>动作、守护、身份封存</span><em>112 部</em></button>
+        <button class="cat" type="button" data-cat="职场逆风"><b>职场逆风</b><span>律政、医疗、职场成长</span><em>87 部</em></button>
+        <button class="cat" type="button" data-cat="家庭伦理"><b>家庭伦理</b><span>代际冲突、中年视角</span><em>70 部</em></button>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="panel deep" id="deep">
+      <h2>九大赛道怎么区分，一部短剧值不值得追看这四点</h2>
+      <p class="sub">面向已有一定观看经验、想提高挑选效率的观众</p>
+
+      <h3>一、都市逆袭与甜宠闪婚：爽感来源完全不同</h3>
+      <p>这两类产量最大，也最容易被混为一谈。都市逆袭的核心是「能力兑现」——主角先被压制，再依靠专业能力、资源或信息差完成翻盘，情绪落点在公开场合的打脸时刻。《退婚后我成了首富千金》把这个结构做得更细，女主翻盘前先补了三个月的财务与法务课，打脸因此显得有说服力。</p>
+      <p>甜宠闪婚的核心则是「关系升温」——两人从陌生到信任，冲突主要来自误会与外部阻力，而不是主角能力不足。《闪婚老公是隐藏大佬》把身份反转当作关系推进的燃料，每一次揭示都对应一次信任升级。判断方法很简单：如果一部剧的高潮戏是主角当众证明自己，它偏逆袭；如果是两人终于说清一件事，它偏甜宠。</p>
+
+      <h3>二、悬疑推理的两条路线：单元案与主线案</h3>
+      <p>悬疑赛道在 2026 年下半年增长最快，但内部差异很大，可以按案件组织方式分成两条路线。</p>
+      <ul class="plain">
+        <li><strong>单元案路线：</strong>每 2 到 3 集解决一个独立案件，主线只在片尾推进一小段。优点是随时可以插入观看，缺点是主线容易显得松散。代表作《第七号档案室》。</li>
+        <li><strong>主线案路线：</strong>全剧只查一个案子，每集揭开一层，信息回收率高但容错率低，一旦中段注水就会掉分。</li>
+        <li><strong>判断依据：</strong>看第 3 集结尾是否已经交代了本剧的核心谜面。如果第 3 集还在铺人物关系而没有抛出谜题，后面的推理大概率不会扎实。</li>
+      </ul>
+
+      <h3>三、重生复仇类的三个质量分水岭</h3>
+      <p>重生是短剧里最容易被滥用的设定，因为「重来一次」天然自带爽感，很多作品因此忽略了动机设计。实际挑选时可以对照三个分水岭。</p>
+      <ul class="plain">
+        <li><strong>重生起点是否具体：</strong>《我在律所当实习生》把起点设为一次具体的败诉，而不是笼统的「含冤而死」，动机因此清晰可查。</li>
+        <li><strong>复仇对象是否升级：</strong>只针对个人的复仇容易陷入重复打脸，把对象换成行业规则或制度性问题，剧情才有纵深。</li>
+        <li><strong>是否保留代价：</strong>好的重生剧会让主角付出代价，比如失去原本的人际关系。全程零成本的翻盘通常撑不过 20 集。</li>
+      </ul>
+
+      <h3>四、古装宫斗与家庭伦理：慢节奏内容的取舍</h3>
+      <p>这两类在短剧里属于「反节奏」存在，单集信息量没有明显钩子，靠氛围和人物关系留住观众。《宫墙柳色》把宫斗手段放在账册与文书上，观众需要跟着人物一起算账，门槛高但回报也高。《母亲的第二次婚礼》几乎没有反派，冲突来自三个子女各自的处境，适合不追求强刺激的观看场景。</p>
+      <div class="callout"><b>一个实用判断：</b>如果一部慢节奏短剧在第 5 集还没有让你记住三个以上人物的具体诉求，它很可能只是节奏慢，而不是内容深。慢节奏的合理性来自人物密度，不来自镜头长度。</div>
+
+      <h3>五、评分、热度与更新节奏怎么一起看</h3>
+      <p>平台上的分数只反映已看观众的判断，对新剧并不友好。更稳妥的做法是把三个指标放在一起。</p>
+      <ul class="plain">
+        <li><strong>评分：</strong>8.5 分以上且评价人数超过 3000，可信度较高；人数不足 500 的高分参考价值有限。</li>
+        <li><strong>热度：</strong>反映当下讨论量，适合找正在更新的剧，但不代表质量。</li>
+        <li><strong>更新节奏：</strong>日更 2 集是主流，双更周更的剧通常制作更精细；已完结剧适合一次看完，避免断更影响情绪连贯。</li>
+      </ul>
+      <p>把这三项组合起来，一个比较稳的筛选顺序是：先按评分筛出 8.5 分以上的候选，再用热度排除已经过气的旧剧，最后看更新状态决定是现在追还是攒完再看。</p>
+    </section>
+
+    <!-- 6 追剧指南 -->
+    <section class="panel" id="guide">
+      <div class="panel-head">
+        <h2>第一次看竖屏短剧的观看顺序<small>从选剧到判断弃剧的完整路径</small></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div><h4>先确定你想获得哪种情绪</h4><p>想快速解压，从都市逆袭或战神归来入手；想放松不想动脑，甜宠闪婚与轻喜剧更合适；想跟着推理，直接进悬疑赛道。</p><span class="hint">提示：不要一上来就选 60 集以上的长剧，试错成本太高。</span></div>
+        </div>
+        <div class="step">
+          <div><h4>用前 3 集做一次快速判断</h4><p>看主角的目标是否明确、反派是否有合理动机、单集结尾的钩子是否让人想点下一集。三项里中两项，就可以继续。</p><span class="hint">提示：第 3 集还没交代清楚主角要什么，后面大概率靠误会撑集数。</span></div>
+        </div>
+        <div class="step">
+          <div><h4>第 8 至 12 集检查是否注水</h4><p>这一段是短剧最容易拖的地方。如果出现连续三集只靠误会推进、配角突然加戏、主角能力被无理由削弱，可以考虑止损。</p><span class="hint">提示：可以跳到第 15 集看主线是否回到正轨，再决定是否补看中间。</span></div>
+        </div>
+        <div class="step">
+          <div><h4>对比同类作品时看结构而不是题材</h4><p>同为甜宠闪婚，《闪婚老公是隐藏大佬》把三次身份揭示分散在不同阶段；有的同类剧把全部反转堆在最后两集，观感会明显不同。</p><span class="hint">提示：比较时优先看反转的分布位置，而不是反转的数量。</span></div>
+        </div>
+        <div class="step">
+          <div><h4>决定是追更还是攒完</h4><p>情绪连贯要求高的剧（悬疑、复仇）建议攒完再看；轻喜剧、甜宠适合追更，每天两集正好。已完结剧适合周末集中消费。</p><span class="hint">提示：追更时留意平台的加更公告，大结局前通常会加播一到两集。</span></div>
+        </div>
+        <div class="step">
+          <div><h4>看完之后用一句话记录</h4><p>写下这部剧最打动你的一个具体场景。积累十部之后，你会发现自己真正偏好的不是题材标签，而是某种冲突处理方式。</p><span class="hint">提示：比「好看」更具体的一句话，下次选剧时最有用。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6b 对照面板 -->
+    <section class="panel" id="compare">
+      <div class="panel-head">
+        <h2>追更与攒完，两种看法的差别<small>以《第七号档案室》和《我家楼下的糖水铺》为例</small></h2>
+      </div>
+      <div class="compare">
+        <div>
+          <h4>适合追更：强悬念、强钩子</h4>
+          <ul>
+            <li>《第七号档案室》每集结尾都留一个未解线索，隔天看反而更容易记住细节。</li>
+            <li>悬疑、复仇类剧情需要与社区同步讨论，弹幕和评论会补上你漏掉的伏笔。</li>
+            <li>追更时容易形成连续的情绪记忆，大结局的爆发力更强。</li>
+            <li>风险：断更或延期会打断推理节奏，需要重新回看上一集。</li>
+          </ul>
+        </div>
+        <div>
+          <h4>适合攒完：生活流、情绪平缓</h4>
+          <ul>
+            <li>《我家楼下的糖水铺》单集独立，攒完一次看不会有断层感。</li>
+            <li>家庭伦理与轻喜剧的情绪曲线平缓，集中观看更接近看一部电影。</li>
+            <li>已完结剧不必担心剧透，可以按自己的节奏暂停。</li>
+            <li>风险：一次看太多容易疲劳，建议每天控制在 10 集以内。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="panel faq" id="faq">
+      <div class="panel-head">
+        <h2>关于竖屏短剧的常见问题<small>更新节奏、类型差异与入门选择</small></h2>
+      </div>
+
+      <details open>
+        <summary>竖屏短剧一般多久更新一次？</summary>
+        <div class="ans"><p>主流排播是日更，每次 2 到 3 集，一部 30 集左右的剧大约 10 到 15 天更完。悬疑推理赛道自 2026 年 11 月起改为每周二、五双更，单次 2 集；古装宫斗因制作周期长，多为隔日更，单次 1 到 2 集。大结局前平台通常会加更一到两集。</p></div>
+      </details>
+
+      <details>
+        <summary>都市逆袭和重生复仇有什么区别？</summary>
+        <div class="ans"><p>都市逆袭不一定要重生，主角靠能力、资源或信息差完成翻盘，重点是公开场合的能力兑现；重生复仇必须包含时间回溯，主角带着前世记忆改写人生，重点是对具体对象的清算。也有作品把两者叠加，比如《我在律所当实习生》既是重生也是职场逆袭，判断时看核心爽点落在「证明自己」还是「清算旧账」。</p></div>
+      </details>
+
+      <details>
+        <summary>第一次接触竖屏短剧，从哪一部开始看比较好？</summary>
+        <div class="ans"><p>建议从 24 到 32 集、已完结或接近完结的作品入手，试错成本低。《退婚后我成了首富千金》适合想看爽感又不想太狗血的观众，《我家楼下的糖水铺》适合睡前放松，《第七号档案室》适合喜欢推理的人。不建议一上来就选 60 集以上的长剧。</p></div>
+      </details>
+
+      <details>
+        <summary>短剧的评分标准通常是什么？</summary>
+        <div class="ans"><p>平台评分主要综合剧情完成度、表演、制作与更新稳定性四项，其中剧情完成度权重最高。8.5 分以上且评价人数超过 3000 的作品通常质量稳定；人数不足 500 的高分波动较大。评论区的讨论内容也是一个参考——集中在剧情和台词的剧，通常比只讨论颜值的剧更耐看。</p></div>
+      </details>
+
+      <details>
+        <summary>单集只有两分钟，剧情会不会很薄？</summary>
+        <div class="ans"><p>时长不等于信息量。竖屏短剧的写法是压缩铺垫、放大冲突，一集通常只推进一个事件。做得好的作品会把世界观拆散在前几集里逐步释放，比如《宫墙柳色》用账册和文书交代宫廷制度，观众跟着人物一起理解规则。真正薄的是靠误会反复撑集数的剧，与单集时长无关。</p></div>
+      </details>
+
+      <details>
+        <summary>古装宫斗短剧和长剧相比，观看体验差在哪？</summary>
+        <div class="ans"><p>短剧版宫斗更依赖单点冲突，一集往往只处理一次交锋，服化道投入相对有限但节奏更快；长剧有空间铺陈群像和制度细节。如果在意服饰与礼仪的还原度，《宫墙柳色》按唐制复原，是短剧里做得比较扎实的一部；如果更想看复杂的势力网络，长剧仍然更合适。</p></div>
+      </details>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="panel" id="comments">
+      <div class="panel-head">
+        <h2>观众在聊什么<small>来自 11 月 18 日至 25 日的 14 条评论</small></h2>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="cmt-head"><span class="avatar">林</span><b>林间有雾</b><span>今天 10:12</span></div><p>第 26 集董事会那段吵得挺真实，女主没有一上来就压住全场，先被二叔拿章程卡了一道，这个处理比直接开挂舒服。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">陈</span><b>陈小满</b><span>今天 09:41</span></div><p>《闪婚老公是隐藏大佬》今晚就结局了，第二层身份揭的时候我确实没猜到。就是前面几集误会有点多，差点弃了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">周</span><b>周末不加班</b><span>昨天 22:30</span></div><p>《重生之我在县城开超市》是我今年看过最不像短剧的短剧，谈房租那段我妈在旁边说这就是她当年遇到的事。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">苏</span><b>苏打水加冰</b><span>昨天 21:05</span></div><p>悬疑赛道这半年确实起来了，但良莠不齐。《第七号档案室》我每集都要暂停看画面里的编号，别的几部就只是挂个悬疑标签。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">何</span><b>何须浅碧</b><span>昨天 19:48</span></div><p>《宫墙柳色》节奏慢，但我挺喜欢这种算账式的宫斗。就是更新太慢，隔日更一集，追得有点累。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">郑</span><b>郑一一</b><span>11 月 23 日</span></div><p>《母亲的第二次婚礼》结局我不太满意，开放式处理有点回避矛盾。但母女那场对话戏真的写得好，看哭了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">吴</span><b>吴桐树下</b><span>11 月 23 日</span></div><p>《我在律所当实习生》引的法条我查了一下，确实是有的，这点挺加分。不过法庭戏还是简化了不少。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">许</span><b>许三页</b><span>11 月 22 日</span></div><p>战神类看多了真的会腻，套路都差不多。《战神归来之龙城》动作设计还行，但感情线基本可以快进。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">高</span><b>高桥凉面</b><span>11 月 22 日</span></div><p>《我家楼下的糖水铺》适合睡前看，一集一个熟客，没什么压力。就是每集太短，看完还想再来一集。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">罗</span><b>罗小北</b><span>11 月 21 日</span></div><p>现在好多剧前 3 集特别抓人，第 10 集开始就靠误会拖，看到第 12 集我就直接跳结局了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">沈</span><b>沈迟</b><span>11 月 20 日</span></div><p>《退婚后我成了首富千金》最难得的是女主没有靠男主解决问题，商战部分虽然简化但逻辑是通的。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">叶</span><b>叶知秋</b><span>11 月 19 日</span></div><p>双更改成周二周五之后，悬疑剧看着确实更连贯了，一次两集刚好够推理一轮。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">彭</span><b>彭彭不胖</b><span>11 月 19 日</span></div><p>甜宠类的通病是男主动机写得单薄，好像天生就喜欢女主。《闪婚老公是隐藏大佬》至少给了个合理的接触理由。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">安</span><b>安之若素</b><span>11 月 18 日</span></div><p>古装类我更看重服化道，《宫墙柳色》的唐制复原做得很细，连文书格式都有讲究，这点值得夸。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="panel" id="news">
+      <div class="panel-head">
+        <h2>相关资讯<small>平台动态与赛道变化</small></h2>
+      </div>
+      <ul class="news">
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-dingdang11/600/400" width="600" height="400" alt="冬季档新剧定档公告配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-25</span>
+            <h4><a href="/#latest">冬季档 6 部新剧定档 12 月 2 日，古装与甜宠各占一半</a></h4>
+            <p>《春深不知处》《一纸婚书》等 6 部新剧公布首播日期，其中 3 部为古装题材，2 部为甜宠闪婚，1 部为家庭伦理。</p>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-xuanyi12/600/400" width="600" height="400" alt="悬疑推理赛道剧目增长数据配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-24</span>
+            <h4><a href="/#deep">悬疑推理赛道两月增 81 部，单元案路线成为主流</a></h4>
+            <p>从 9 月的 62 部增至 11 月的 143 部，其中采用单元案结构的有 87 部，主线单案的 56 部，前者平均评分高出 0.3 分。</p>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-paibo13/600/400" width="600" height="400" alt="平台排播调整公告配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-21</span>
+            <h4><a href="/#latest">悬疑赛道改为每周二、五双更，单次更新 2 集</a></h4>
+            <p>平台排播调整自 11 月 21 日起生效，涉及悬疑推理类目前在更的 14 部作品，观众可在更新页查看新的集数日历。</p>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-danmu14/600/400" width="600" height="400" alt="角色弹幕互动功能上线配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-19</span>
+            <h4><a href="/#comments">《退婚后我成了首富千金》开放角色弹幕，可对具体台词回应</a></h4>
+            <p>第 20 集起支持角色维度弹幕，观众可针对某句台词单独回应，评论区中关于董事会戏份的讨论量当日增长明显。</p>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-fanwai15/600/400" width="600" height="400" alt="战神题材番外篇上线配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-22</span>
+            <h4><a href="/#featured">《战神归来之龙城》番外篇上线两集，补完退役前任务线</a></h4>
+            <p>番外篇「旧部」聚焦男主退役前的最后一次任务，补足了正片中一笔带过的背景，动作戏占比高于正片。</p>
+          </div>
+        </li>
+        <li>
+          <img src="https://picsum.photos/seed/huangguo-news-shenghuo16/600/400" width="600" height="400" alt="生活流短剧口碑上升讨论配图" loading="lazy">
+          <div>
+            <span class="date">2026-11-20</span>
+            <h4><a href="/#deep">生活流短剧口碑走高，《重生之我在县城开超市》评分升至 9.2</a></h4>
+            <p>家庭伦理与生活流题材近一个月平均评分上升 0.2 分，评论区讨论集中在细节真实度与生活感的还原方式上。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="panel" id="related">
+      <div class="panel-head">
+        <h2>延伸方向<small>从已看过的剧出发，往这些方向找下一部</small></h2>
+      </div>
+      <div class="rel-tags">
+        <a href="/#featured">女官视角宫斗</a>
+        <a href="/#featured">律政职场重生</a>
+        <a href="/#featured">县城经营流</a>
+        <a href="/#featured">单元案件推理</a>
+        <a href="/#featured">先婚后爱身份反转</a>
+        <a href="/#featured">中年女性再婚题材</a>
+        <a href="/#featured">市井群像轻喜剧</a>
+        <a href="/#featured">退役特勤动作线</a>
+      </div>
+    </section>
+
+    <!-- 11 补充板块：时间线 -->
+    <section class="panel" id="timeline">
+      <div class="panel-head">
+        <h2>近期剧目时间线<small>从定档到完结的关键节点</small></h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><span class="d">2026-11-25</span><b>《退婚后我成了首富千金》第 26 集上线</b><p>董事会股权之争进入正面交锋，本集为全剧第三个大转折点。</p></div>
+        <div class="tl-item"><span class="d">2026-11-25</span><b>《闪婚老公是隐藏大佬》大结局</b><p>今晚 20:00 上线第 30 集，第三层身份揭示与结局同步播出。</p></div>
+        <div class="tl-item"><span class="d">2026-11-23</span><b>《母亲的第二次婚礼》全 24 集完结</b><p>开放式结局上线，评论区出现两种解读方向。</p></div>
+        <div class="tl-item"><span class="d">2026-11-21</span><b>悬疑赛道排播调整生效</b><p>改为每周二、五双更，涉及在更的 14 部作品。</p></div>
+        <div class="tl-item"><span class="d">2026-11-20</span><b>冬季档 6 部新剧定档</b><p>首播日期统一为 12 月 2 日，题材集中在古装与甜宠。</p></div>
+        <div class="tl-item"><span class="d">2026-11-19</span><b>角色弹幕功能开放</b><p>《退婚后我成了首富千金》第 20 集起支持对具体台词回应。</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="rail rail-right" aria-label="辅助信息">
+    <div class="rail-card">
+      <div class="rail-title">今日更新速览</div>
+      <ul class="chan-list">
+        <li><a href="/#latest">退婚后我成了首富千金<i>26 集</i></a></li>
+        <li><a href="/#latest">第七号档案室<i>21 集</i></a></li>
+        <li><a href="/#latest">重生之我在县城开超市<i>18 集</i></a></li>
+        <li><a href="/#latest">宫墙柳色<i>14 集</i></a></li>
+        <li><a href="/#latest">闪婚老公是隐藏大佬<i>29 集</i></a></li>
+        <li><a href="/#latest">我在律所当实习生<i>22 集</i></a></li>
+      </ul>
+      <div class="rail-split"></div>
+      <div class="rail-note">今日共 <b>37 部</b> 更新，其中 <b>5 部</b> 迎来大结局，悬疑类双更日。</div>
+    </div>
+
+    <div class="rail-card rank-card">
+      <div class="rail-title">评分最高 5 部</div>
+      <ol class="rank-list">
+        <li><span class="no">1</span><span><span class="t">重生之我在县城开超市</span><span class="m">9.2 分 · 生活流</span></span></li>
+        <li><span class="no">2</span><span><span class="t">退婚后我成了首富千金</span><span class="m">9.1 分 · 都市逆袭</span></span></li>
+        <li><span class="no">3</span><span><span class="t">闪婚老公是隐藏大佬</span><span class="m">8.9 分 · 甜宠闪婚</span></span></li>
+        <li><span class="no">4</span><span><span class="t">第七号档案室</span><span class="m">8.8 分 · 悬疑推理</span></span></li>
+        <li><span class="no">5</span><span><span class="t">宫墙柳色</span><span class="m">8.7 分 · 古装宫斗</span></span></li>
+      </ol>
+    </div>
+
+    <div class="rail-card rank-card">
+      <div class="rail-title">编辑提示</div>
+      <div class="rail-note">
+        <b>入门推荐：</b>《退婚后我成了首富千金》已更 26 集，节奏稳定。<br><br>
+        <b>攒剧推荐：</b>《母亲的第二次婚礼》已完结，一次看完不打断情绪。<br><br>
+        <b>谨慎尝试：</b>60 集以上且仍在更新初期的作品，注水风险较高。
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="logo-text">黄果<em>al</em>短剧</span>
+        <p>聚焦竖屏微短剧的内容聚合与追剧服务，覆盖都市逆袭、甜宠闪婚、古装宫斗、悬疑推理等九大方向，提供剧目信息、评分参考与观看顺序建议。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="/#category">都市逆袭</a></li>
+          <li><a href="/#category">甜宠闪婚</a></li>
+          <li><a href="/#category">古装宫斗</a></li>
+          <li><a href="/#category">悬疑推理</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>发现与解读</h4>
+        <ul>
+          <li><a href="/#featured">精选剧目</a></li>
+          <li><a href="/#deep">赛道解析</a></li>
+          <li><a href="/#guide">观看顺序指南</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区与动态</h4>
+        <ul>
+          <li><a href="/#latest">最新更新</a></li>
+          <li><a href="/#comments">观众评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#rank">热度榜单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="note">页面中的评分、热度、评论与更新时间均为站内示例数据，用于说明内容组织方式，不代表任何第三方平台的真实排名。<b>剧名、人物与剧情描述为示例条目。</b></div>
+      <div>© 2026 黄果al短剧 · 内容示例站点</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端菜单 */
+  var menuBtn = document.getElementById('menuBtn');
+  var headNav = document.getElementById('headNav');
+  if(menuBtn && headNav){
+    menuBtn.addEventListener('click', function(){
+      var open = headNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    headNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        headNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 本地搜索：过滤精选卡片 */
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResult');
+
+  function doSearch(){
+    if(!grid) return;
+    var q = (input.value || '').trim().toLowerCase();
+    var cards = grid.querySelectorAll('.card');
+    var hits = 0;
+    cards.forEach(function(card){
+      card.classList.remove('hit');
+      if(!q){ card.style.display = ''; hits++; return; }
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ hits++; card.classList.add('hit'); }
+    });
+    if(noResult){
+      noResult.style.display = (q && hits === 0) ? 'block' : 'none';
+    }
+    if(q && hits > 0){
+      var target = document.getElementById('featured');
+      if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    }
+  }
+
+  if(btn){ btn.addEventListener('click', doSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('search', doSearch);
+  }
+
+  /* 分类按钮：定位到精选区并作为关键词筛选 */
+  var cats = document.querySelectorAll('.cat');
+  cats.forEach(function(cat){
+    cat.addEventListener('click', function(){
+      var key = cat.getAttribute('data-cat') || '';
+      if(input){
+        input.value = key;
+        doSearch();
+      }
+    });
+  });
+
+  /* 随机看一部：在精选卡片中随机定位 */
+  var randomBtn = document.getElementById('randomBtn');
+  if(randomBtn){
+    randomBtn.addEventListener('click', function(){
+      if(!grid) return;
+      var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+      if(!cards.length) return;
+      if(input && input.value){ input.value = ''; doSearch(); }
+      var pick = cards[Math.floor(Math.random() * cards.length)];
+      cards.forEach(function(c){ c.style.borderColor = ''; });
+      pick.style.borderColor = '#e8542f';
+      pick.scrollIntoView({behavior:'smooth', block:'center'});
+      pick.style.transition = 'box-shadow .3s';
+      pick.style.boxShadow = '0 10px 30px rgba(232,84,47,.22)';
+      setTimeout(function(){ pick.style.boxShadow = ''; }, 1600);
+    });
+  }
+})();
+</script>
+</body>
+      </html>
